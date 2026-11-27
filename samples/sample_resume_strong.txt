@@ -1,0 +1,22 @@
+Aarav Sharma
+Senior Python & AI Engineer | Pune, India | aarav.sharma@example.com
+
+Summary:
+Backend and Applied AI Engineer with 4.5 years of experience building low-latency Python microservices and production Retrieval-Augmented Generation (RAG) systems.
+
+Experience:
+Applied AI Engineer — NovaDocs AI (2023 – Present)
+- Architected an on-premise document intelligence API using FastAPI, Pydantic v2, and asyncio serving 15k+ daily requests.
+- Built hybrid RAG pipelines combining FAISS semantic search with BM25 lexical matching in LangChain.
+- Deployed quantized Llama 3.1 and Qwen 2.5 models via Ollama and vLLM to meet strict enterprise data-privacy rules.
+- Designed automated pytest suites and GitHub Actions CI/CD pipelines with Docker container builds.
+
+Backend Software Engineer — FinStack Labs (2021 – 2023)
+- Developed PostgreSQL-backed billing and analytics REST APIs in Python and FastAPI.
+- Built internal evaluation dashboards using Streamlit to monitor retrieval precision and latency.
+
+Skills:
+Python, FastAPI, Pydantic, LangChain, FAISS, BM25, Ollama, vLLM, PostgreSQL, Docker, pytest, GitHub Actions, Streamlit, asyncio.
+
+Education:
+B.Tech in Computer Science — NIT Nagpur (2021)

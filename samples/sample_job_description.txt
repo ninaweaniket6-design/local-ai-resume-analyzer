@@ -1,0 +1,16 @@
+Senior Backend & AI Engineer
+
+About the Role:
+We are hiring a Backend & AI Engineer to design and maintain local-first document intelligence services and production Python APIs.
+
+Key Requirements:
+- 3+ years of production Python development experience.
+- Strong experience building REST APIs with FastAPI and Pydantic.
+- Hands-on experience designing RAG pipelines with LangChain, vector databases (FAISS, Chroma, or pgvector), and embeddings.
+- Experience deploying local or open-weights LLMs (Ollama, vLLM, or Hugging Face).
+- Proficiency with Docker, GitHub Actions CI/CD, and automated testing with pytest.
+- Experience with PostgreSQL and asynchronous Python (asyncio / httpx).
+
+Nice to Have:
+- Hybrid search (BM25 + dense vector retrieval) and LLM evaluation frameworks.
+- Frontend prototyping with Streamlit or React.
